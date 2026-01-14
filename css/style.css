@@ -1,0 +1,64 @@
+/* Fondo de la página */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f0fb; /* lavanda muy suave */
+  padding: 20px;
+}
+
+/* Títulos h2 centrados y con color oscuro */
+h2 {
+  color: #4b3ca7; /* morado oscuro */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Contenedores centrados */
+.container {
+  max-width: 400px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 25px; /* espacio interno */
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Botones primarios morados */
+
+.btn-purple {
+  background-color: #6a4b9e; /* mismo morado que los otros botones */
+  color: white;
+  border: none;
+}
+
+.btn-purple:hover {
+  background-color: #593686; /* morado más oscuro al pasar el mouse */
+  color: white;
+}
+
+.btn-primary {
+  background-color: #7e5bef;  /* morado suave */
+  border-color: #7e5bef;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #5f3dc1;  /* morado más intenso al pasar mouse */
+  border-color: #5f3dc1;
+}
+
+/* Botones secundarios lavanda */
+.btn-secondary {
+  background-color: #d6c5f9;  /* lavanda muy suave */
+  border-color: #d6c5f9;
+  color: #343a40;
+}
+
+.btn-secondary:hover {
+  background-color: #b8a1f0;  /* lavanda más intenso */
+  border-color: #b8a1f0;
+}
+
+/* Inputs y labels */
+.form-control {
+  margin-bottom: 15px;
+}
